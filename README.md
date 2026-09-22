@@ -72,4 +72,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/senthil0905/leetcode/tree/main/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/senthil0905/leetcode/tree/main/0008-string-to-integer-atoi/) | Medium |
 <!---LeetCode Topics End-->
