@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/senthil0905/leetcode/tree/main/0007-reverse-integer/) | Medium |
+| [0029-divide-two-integers](https://github.com/senthil0905/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,4 +87,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/senthil0905/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0029-divide-two-integers](https://github.com/senthil0905/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 <!---LeetCode Topics End-->
