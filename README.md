@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0016-3sum-closest](https://github.com/senthil0905/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/senthil0905/leetcode/tree/main/0018-4sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/senthil0905/leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/senthil0905/leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0042-trapping-rain-water](https://github.com/senthil0905/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0057-insert-interval](https://github.com/senthil0905/leetcode/tree/main/0057-insert-interval/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/senthil0905/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -72,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/senthil0905/leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/senthil0905/leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/senthil0905/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/senthil0905/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 ## Math
