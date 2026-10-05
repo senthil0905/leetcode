@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/senthil0905/leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0029-divide-two-integers](https://github.com/senthil0905/leetcode/tree/main/0029-divide-two-integers/) | Medium |
+| [2235-add-two-integers](https://github.com/senthil0905/leetcode/tree/main/2235-add-two-integers/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
