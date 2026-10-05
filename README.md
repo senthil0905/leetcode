@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0029-divide-two-integers](https://github.com/senthil0905/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0258-add-digits](https://github.com/senthil0905/leetcode/tree/main/0258-add-digits/) | Easy |
 | [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/senthil0905/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/senthil0905/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2235-add-two-integers](https://github.com/senthil0905/leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/senthil0905/leetcode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
@@ -146,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/senthil0905/leetcode/tree/main/0258-add-digits/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/senthil0905/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
