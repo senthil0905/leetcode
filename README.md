@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/senthil0905/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/senthil0905/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/senthil0905/leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0029-divide-two-integers](https://github.com/senthil0905/leetcode/tree/main/0029-divide-two-integers/) | Medium |
+| [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/senthil0905/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2235-add-two-integers](https://github.com/senthil0905/leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/senthil0905/leetcode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
@@ -127,4 +129,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/senthil0905/leetcode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/senthil0905/leetcode/tree/main/1025-divisor-game/) | Easy |
 <!---LeetCode Topics End-->
