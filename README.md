@@ -97,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2235-add-two-integers](https://github.com/senthil0905/leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/senthil0905/leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/senthil0905/leetcode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
+| [2651-calculate-delayed-arrival-time](https://github.com/senthil0905/leetcode/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
